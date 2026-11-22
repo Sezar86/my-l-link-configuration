@@ -38,61 +38,11 @@
   ],
   "outbounds": [
     {
-      "protocol": "shadowsocks",
-      "settings": {
-        "address": "3.121.71.212",
-        "port": 443,
-        "method": "2022-blake3-chacha20-poly1305",
-        "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
-      },
-      "tag": "l-01-ss"
-    },
-    {
-      "protocol": "hysteria",
-      "settings": {
-        "version": 2,
-        "address": "172.239.237.82",
-        "port": 8443
-      },
-      "streamSettings": {
-        "network": "hysteria",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "api.push.apple.com",
-          "alpn": [
-            "h3"
-          ],
-          "pinnedPeerCertSha256": "0930eb75c8a9d13dec852155923b4b9971136239189e5c6fbafc7fc9afef2f28"
-        },
-        "hysteriaSettings": {
-          "version": 2,
-          "auth": "91986884b997637142d8290c103996e9dd1d241e77d5f65b9906c885bff002fd"
-        },
-        "finalmask": {
-          "udp": [
-            {
-              "type": "noise",
-              "settings": {
-                "reset": "30-60",
-                "noise": [
-                  {
-                    "rand": "8-64",
-                    "delay": "10-20"
-                  }
-                ]
-              }
-            }
-          ]
-        }
-      },
-      "tag": "l-02-hy2"
-    },
-    {
       "protocol": "vless",
       "settings": {
-        "address": "34.247.196.190",
-        "port": 443,
-        "id": "fad6c240-14d0-47ce-9264-21c5f18689c1",
+        "address": "130.110.249.115",
+        "port": 58002,
+        "id": "4a74777f-d84c-47f9-808a-9957c5720e91",
         "encryption": "none",
         "flow": "xtls-rprx-vision"
       },
@@ -100,22 +50,74 @@
         "network": "raw",
         "security": "reality",
         "realitySettings": {
-          "serverName": "www.amazon.com",
+          "serverName": "www.cloudflare.com",
           "fingerprint": "chrome",
-          "password": "ZODw0ijKEfbSpHjvQqTyYzsbLpnlnA3j9Io5PfmZ-Ts"
+          "password": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
+          "shortId": "1f2519bb96e5589c"
         }
       },
-      "tag": "l-03-vless"
+      "tag": "l-01-vless"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "address": "45.82.31.85",
+        "port": 63100,
+        "id": "df24f582-a3b6-4a59-97d6-8a124b7a6f82",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
+      },
+      "streamSettings": {
+        "network": "raw",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "www.cloudflare.com",
+          "fingerprint": "chrome",
+          "password": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
+          "shortId": "1f2519bb96e5589c"
+        }
+      },
+      "tag": "l-02-vless"
     },
     {
       "protocol": "shadowsocks",
       "settings": {
-        "address": "18.171.204.165",
-        "port": 443,
+        "address": "163.176.112.145",
+        "port": 59319,
         "method": "2022-blake3-chacha20-poly1305",
-        "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
+        "password": "Ic+OAC77+mKdy0qMwPPjzkeu5dXrNYYa+hCdEXx3P2U="
+      },
+      "tag": "l-03-ss"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "address": "129.146.200.49",
+        "port": 50356,
+        "method": "2022-blake3-chacha20-poly1305",
+        "password": "011mfoSmYFVhBNbKk0V5DxqGs9PwrsqY+9EAhOll+58="
       },
       "tag": "l-04-ss"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "address": "84.235.178.93",
+        "port": 45819,
+        "method": "2022-blake3-chacha20-poly1305",
+        "password": "q0ITzwUdzlpmZiYujM5nG485R+PLTOyEaQmfaRBzbB0="
+      },
+      "tag": "l-05-ss"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "address": "47.85.227.36",
+        "port": 443,
+        "method": "2022-blake3-chacha20-poly1305",
+        "password": "3NBsnBLanPfG6i3S2GTHineswr6EeSJPb0PCeMQoGoA="
+      },
+      "tag": "l-06-ss"
     },
     {
       "tag": "direct",
@@ -134,7 +136,7 @@
         "selector": [
           "l-"
         ],
-        "fallbackTag": "l-01-ss",
+        "fallbackTag": "l-01-vless",
         "strategy": {
           "type": "leastPing"
         }
