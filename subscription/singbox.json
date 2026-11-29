@@ -45,12 +45,12 @@
       "tag": "👽 Anonymous L 🚀",
       "outbounds": [
         "👽 Anonymous L 🌐",
-        "🇮🇹 Italy · Milan · VLESS",
-        "🇲🇽 Mexico · Monterrey · VLESS",
+        "🇫🇷 France · Marseille · VLESS",
         "🇬🇧 United Kingdom · Cardiff · SS",
-        "🇳🇱 Netherlands · Amsterdam · SS",
+        "🇺🇸 U.S.A. · Phoenix · SS",
         "🇩🇪 Germany · Frankfurt · SS",
-        "🇩🇪 Germany · Frankfurt · SS #2"
+        "🇩🇪 Germany · Frankfurt · SS #2",
+        "🇧🇷 Brazil · São Paulo · VLESS"
       ],
       "default": "👽 Anonymous L 🌐"
     },
@@ -58,12 +58,12 @@
       "type": "urltest",
       "tag": "👽 Anonymous L 🌐",
       "outbounds": [
-        "🇮🇹 Italy · Milan · VLESS",
-        "🇲🇽 Mexico · Monterrey · VLESS",
+        "🇫🇷 France · Marseille · VLESS",
         "🇬🇧 United Kingdom · Cardiff · SS",
-        "🇳🇱 Netherlands · Amsterdam · SS",
+        "🇺🇸 U.S.A. · Phoenix · SS",
         "🇩🇪 Germany · Frankfurt · SS",
-        "🇩🇪 Germany · Frankfurt · SS #2"
+        "🇩🇪 Germany · Frankfurt · SS #2",
+        "🇧🇷 Brazil · São Paulo · VLESS"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -71,31 +71,10 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇹 Italy · Milan · VLESS",
-      "server": "172.232.198.176",
-      "server_port": 60365,
-      "uuid": "7fbab06e-9894-468f-ac5a-c4220bd9cf50",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
-          "short_id": "1f2519bb96e5589c"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇲🇽 Mexico · Monterrey · VLESS",
-      "server": "40.233.25.235",
-      "server_port": 60376,
-      "uuid": "90fcd0a3-8380-4e5a-9d29-db64806e9eb1",
+      "tag": "🇫🇷 France · Marseille · VLESS",
+      "server": "130.110.241.146",
+      "server_port": 63447,
+      "uuid": "dd09010c-73dd-497e-b39f-396a1b013bd2",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
@@ -114,34 +93,55 @@
     {
       "type": "shadowsocks",
       "tag": "🇬🇧 United Kingdom · Cardiff · SS",
-      "server": "134.65.63.0",
+      "server": "129.151.84.222",
       "server_port": 61312,
       "method": "2022-blake3-chacha20-poly1305",
-      "password": "AngdqkbPkzwq4ebiBoMTKgUa9Rh/GoL1yHT5LiKFD08="
+      "password": "zKRwRBW8cAUxwDD7Xd3w5e/1D73fcxxD0wHLYny2egk="
     },
     {
       "type": "shadowsocks",
-      "tag": "🇳🇱 Netherlands · Amsterdam · SS",
-      "server": "51.170.186.117",
-      "server_port": 45819,
+      "tag": "🇺🇸 U.S.A. · Phoenix · SS",
+      "server": "129.146.118.114",
+      "server_port": 50356,
       "method": "2022-blake3-chacha20-poly1305",
-      "password": "PBGKTcw0S5CbBbXs/Nvi/9F4+biKaNVXss4qBSDrcSQ="
+      "password": "hLJenUWX+BiJfyKfK+fGdEd+jQKDo6z4et01QLC/Deo="
     },
     {
       "type": "shadowsocks",
       "tag": "🇩🇪 Germany · Frankfurt · SS",
-      "server": "92.5.156.236",
-      "server_port": 59924,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "Y7f0ziCm1vFii0KDlRjOM/Wc7BEJelkUFCVDzv1pr4o="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 Germany · Frankfurt · SS #2",
       "server": "47.85.98.222",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
       "password": "3NBsnBLanPfG6i3S2GTHineswr6EeSJPb0PCeMQoGoA="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 Germany · Frankfurt · SS #2",
+      "server": "130.61.239.130",
+      "server_port": 59924,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "JTeF9YZ980rWJuED/uVTMmR7zrfHYlQBfC634Ikgvos="
+    },
+    {
+      "type": "vless",
+      "tag": "🇧🇷 Brazil · São Paulo · VLESS",
+      "server": "172.233.27.145",
+      "server_port": 64552,
+      "uuid": "504b7143-71e0-4cf0-909b-5ff271bd03d6",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
+          "short_id": "1f2519bb96e5589c"
+        }
+      }
     },
     {
       "type": "direct",
