@@ -45,12 +45,12 @@
       "tag": "👽 Anonymous L 🚀",
       "outbounds": [
         "👽 Anonymous L 🌐",
-        "🇩🇪 Germany · Frankfurt · SS",
         "🇮🇹 Italy · Milan · VLESS",
-        "🇺🇸 U.S.A. · Ashburn · VLESS",
-        "🇺🇸 U.S.A. · Phoenix · SS",
-        "🇳🇱 Netherlands · Amsterdam · VLESS",
-        "🇬🇧 United Kingdom · Cardiff · SS"
+        "🇲🇽 Mexico · Monterrey · VLESS",
+        "🇬🇧 United Kingdom · Cardiff · SS",
+        "🇳🇱 Netherlands · Amsterdam · SS",
+        "🇩🇪 Germany · Frankfurt · SS",
+        "🇩🇪 Germany · Frankfurt · SS #2"
       ],
       "default": "👽 Anonymous L 🌐"
     },
@@ -58,24 +58,16 @@
       "type": "urltest",
       "tag": "👽 Anonymous L 🌐",
       "outbounds": [
-        "🇩🇪 Germany · Frankfurt · SS",
         "🇮🇹 Italy · Milan · VLESS",
-        "🇺🇸 U.S.A. · Ashburn · VLESS",
-        "🇺🇸 U.S.A. · Phoenix · SS",
-        "🇳🇱 Netherlands · Amsterdam · VLESS",
-        "🇬🇧 United Kingdom · Cardiff · SS"
+        "🇲🇽 Mexico · Monterrey · VLESS",
+        "🇬🇧 United Kingdom · Cardiff · SS",
+        "🇳🇱 Netherlands · Amsterdam · SS",
+        "🇩🇪 Germany · Frankfurt · SS",
+        "🇩🇪 Germany · Frankfurt · SS #2"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
       "tolerance": 50
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 Germany · Frankfurt · SS",
-      "server": "92.5.156.236",
-      "server_port": 59924,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "Y7f0ziCm1vFii0KDlRjOM/Wc7BEJelkUFCVDzv1pr4o="
     },
     {
       "type": "vless",
@@ -100,39 +92,10 @@
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 U.S.A. · Ashburn · VLESS",
-      "server": "172.234.38.135",
-      "server_port": 59557,
-      "uuid": "68ff3673-fe28-47d6-a602-ab23cf5ec00f",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
-          "short_id": "1f2519bb96e5589c"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇺🇸 U.S.A. · Phoenix · SS",
-      "server": "129.146.118.114",
-      "server_port": 50356,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "hLJenUWX+BiJfyKfK+fGdEd+jQKDo6z4et01QLC/Deo="
-    },
-    {
-      "type": "vless",
-      "tag": "🇳🇱 Netherlands · Amsterdam · VLESS",
-      "server": "158.101.214.73",
-      "server_port": 58873,
-      "uuid": "3ec17af8-4a6a-439c-946a-e5408f37ba9b",
+      "tag": "🇲🇽 Mexico · Monterrey · VLESS",
+      "server": "40.233.25.235",
+      "server_port": 60376,
+      "uuid": "90fcd0a3-8380-4e5a-9d29-db64806e9eb1",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
@@ -151,10 +114,34 @@
     {
       "type": "shadowsocks",
       "tag": "🇬🇧 United Kingdom · Cardiff · SS",
-      "server": "129.151.84.222",
+      "server": "134.65.63.0",
       "server_port": 61312,
       "method": "2022-blake3-chacha20-poly1305",
-      "password": "zKRwRBW8cAUxwDD7Xd3w5e/1D73fcxxD0wHLYny2egk="
+      "password": "AngdqkbPkzwq4ebiBoMTKgUa9Rh/GoL1yHT5LiKFD08="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇳🇱 Netherlands · Amsterdam · SS",
+      "server": "51.170.186.117",
+      "server_port": 45819,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "PBGKTcw0S5CbBbXs/Nvi/9F4+biKaNVXss4qBSDrcSQ="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 Germany · Frankfurt · SS",
+      "server": "92.5.156.236",
+      "server_port": 59924,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "Y7f0ziCm1vFii0KDlRjOM/Wc7BEJelkUFCVDzv1pr4o="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 Germany · Frankfurt · SS #2",
+      "server": "47.85.98.222",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "3NBsnBLanPfG6i3S2GTHineswr6EeSJPb0PCeMQoGoA="
     },
     {
       "type": "direct",
