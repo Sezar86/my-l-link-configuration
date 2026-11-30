@@ -45,12 +45,12 @@
       "tag": "👽 Anonymous L 🚀",
       "outbounds": [
         "👽 Anonymous L 🌐",
-        "🇫🇷 France · Marseille · VLESS",
-        "🇧🇷 Brazil · São Paulo · VLESS",
         "🇩🇪 Germany · Frankfurt · SS",
-        "🇬🇧 United Kingdom · Cardiff · SS",
+        "🇸🇪 Sweden · Stockholm · VLESS",
+        "🇲🇽 Mexico · Monterrey · VLESS",
+        "🇳🇱 Netherlands · Amsterdam · VLESS",
         "🇺🇸 U.S.A. · Phoenix · SS",
-        "🇩🇪 Germany · Frankfurt · VLESS"
+        "🇧🇷 Brazil · São Paulo · SS"
       ],
       "default": "👽 Anonymous L 🌐"
     },
@@ -58,58 +58,16 @@
       "type": "urltest",
       "tag": "👽 Anonymous L 🌐",
       "outbounds": [
-        "🇫🇷 France · Marseille · VLESS",
-        "🇧🇷 Brazil · São Paulo · VLESS",
         "🇩🇪 Germany · Frankfurt · SS",
-        "🇬🇧 United Kingdom · Cardiff · SS",
+        "🇸🇪 Sweden · Stockholm · VLESS",
+        "🇲🇽 Mexico · Monterrey · VLESS",
+        "🇳🇱 Netherlands · Amsterdam · VLESS",
         "🇺🇸 U.S.A. · Phoenix · SS",
-        "🇩🇪 Germany · Frankfurt · VLESS"
+        "🇧🇷 Brazil · São Paulo · SS"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
       "tolerance": 50
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇷 France · Marseille · VLESS",
-      "server": "129.151.226.28",
-      "server_port": 61060,
-      "uuid": "3bf51e55-7260-47b3-9536-964a92012e03",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
-          "short_id": "1f2519bb96e5589c"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇧🇷 Brazil · São Paulo · VLESS",
-      "server": "172.233.27.145",
-      "server_port": 64552,
-      "uuid": "504b7143-71e0-4cf0-909b-5ff271bd03d6",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
-          "short_id": "1f2519bb96e5589c"
-        }
-      }
     },
     {
       "type": "shadowsocks",
@@ -120,27 +78,11 @@
       "password": "3NBsnBLanPfG6i3S2GTHineswr6EeSJPb0PCeMQoGoA="
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇬🇧 United Kingdom · Cardiff · SS",
-      "server": "129.151.84.222",
-      "server_port": 61312,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "zKRwRBW8cAUxwDD7Xd3w5e/1D73fcxxD0wHLYny2egk="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇺🇸 U.S.A. · Phoenix · SS",
-      "server": "129.146.73.172",
-      "server_port": 50356,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "WfPA+Vaf13eHsft/JjMBj0KEf3y3u5FcTpVUvis4D6g="
-    },
-    {
       "type": "vless",
-      "tag": "🇩🇪 Germany · Frankfurt · VLESS",
-      "server": "31.184.244.4",
-      "server_port": 63294,
-      "uuid": "a44a63df-73f1-40e6-9335-2bf00504a141",
+      "tag": "🇸🇪 Sweden · Stockholm · VLESS",
+      "server": "129.151.200.188",
+      "server_port": 64440,
+      "uuid": "a2f43221-34f8-41f1-9cef-9c851b4ecbca",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
@@ -155,6 +97,64 @@
           "short_id": "1f2519bb96e5589c"
         }
       }
+    },
+    {
+      "type": "vless",
+      "tag": "🇲🇽 Mexico · Monterrey · VLESS",
+      "server": "40.233.14.223",
+      "server_port": 61263,
+      "uuid": "5445f463-c444-47f7-aeb6-9800b6f89715",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
+          "short_id": "1f2519bb96e5589c"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇳🇱 Netherlands · Amsterdam · VLESS",
+      "server": "158.180.13.65",
+      "server_port": 64240,
+      "uuid": "0dcf0161-5524-40f2-abc5-5026260ce845",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
+          "short_id": "1f2519bb96e5589c"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇺🇸 U.S.A. · Phoenix · SS",
+      "server": "129.146.73.172",
+      "server_port": 50356,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "WfPA+Vaf13eHsft/JjMBj0KEf3y3u5FcTpVUvis4D6g="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇧🇷 Brazil · São Paulo · SS",
+      "server": "150.230.82.60",
+      "server_port": 59319,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "Bjdfi4mlRH6bWySi5uP78mew4ybgUJuMguEpDg8NCAk="
     },
     {
       "type": "direct",
