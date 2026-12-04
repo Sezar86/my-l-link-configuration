@@ -38,21 +38,11 @@
   ],
   "outbounds": [
     {
-      "protocol": "shadowsocks",
-      "settings": {
-        "address": "129.148.57.225",
-        "port": 59319,
-        "method": "2022-blake3-chacha20-poly1305",
-        "password": "cdJ69r4bze+xW95eKzVedi9qB30yhCXnvX0Ti4BTc7E="
-      },
-      "tag": "l-01-ss"
-    },
-    {
       "protocol": "vless",
       "settings": {
-        "address": "129.151.214.19",
-        "port": 65478,
-        "id": "c317bd0b-42d6-4708-8711-752712d5545f",
+        "address": "155.181.43.62",
+        "port": 60702,
+        "id": "4193ba00-4edd-4d44-a36d-def1ef0b5b47",
         "encryption": "none",
         "flow": "xtls-rprx-vision"
       },
@@ -66,17 +56,58 @@
           "shortId": "1f2519bb96e5589c"
         }
       },
-      "tag": "l-02-vless"
+      "tag": "l-01-vless"
     },
     {
       "protocol": "shadowsocks",
       "settings": {
-        "address": "47.90.211.133",
+        "address": "129.151.82.68",
+        "port": 61312,
+        "method": "2022-blake3-chacha20-poly1305",
+        "password": "kvItugYB8skWJedaiCeG7V9E86600NnyKgDutOYoo5c="
+      },
+      "tag": "l-02-ss"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "address": "5.252.26.68",
+        "port": 61585,
+        "id": "459115af-d3e2-493d-827d-a6b48c7356da",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
+      },
+      "streamSettings": {
+        "network": "raw",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "www.cloudflare.com",
+          "fingerprint": "chrome",
+          "password": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
+          "shortId": "1f2519bb96e5589c"
+        }
+      },
+      "tag": "l-03-vless"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "address": "47.90.157.127",
         "port": 443,
         "method": "2022-blake3-chacha20-poly1305",
         "password": "3NBsnBLanPfG6i3S2GTHineswr6EeSJPb0PCeMQoGoA="
       },
-      "tag": "l-03-ss"
+      "tag": "l-04-ss"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "address": "51.170.191.189",
+        "port": 45819,
+        "method": "2022-blake3-chacha20-poly1305",
+        "password": "F9RF6x6BIroZyj9h5z5KkRhaKcnaL9tQCxOvA/v0AJY="
+      },
+      "tag": "l-05-ss"
     },
     {
       "protocol": "shadowsocks",
@@ -86,49 +117,7 @@
         "method": "2022-blake3-chacha20-poly1305",
         "password": "pn97P3ODOpEYfBnP51II7zp3JSF7PzsVnx8ffaHjMVk="
       },
-      "tag": "l-04-ss"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "address": "104.105.78.210",
-        "port": 61216,
-        "id": "bfd75680-62dc-4c38-bd44-a08c24941aaf",
-        "encryption": "none",
-        "flow": "xtls-rprx-vision"
-      },
-      "streamSettings": {
-        "network": "raw",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "www.cloudflare.com",
-          "fingerprint": "chrome",
-          "password": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
-          "shortId": "1f2519bb96e5589c"
-        }
-      },
-      "tag": "l-05-vless"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "address": "143.47.185.201",
-        "port": 62663,
-        "id": "9de91118-f434-417c-bda0-fa4f88cc4d7a",
-        "encryption": "none",
-        "flow": "xtls-rprx-vision"
-      },
-      "streamSettings": {
-        "network": "raw",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "www.cloudflare.com",
-          "fingerprint": "chrome",
-          "password": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
-          "shortId": "1f2519bb96e5589c"
-        }
-      },
-      "tag": "l-06-vless"
+      "tag": "l-06-ss"
     },
     {
       "tag": "direct",
@@ -147,7 +136,7 @@
         "selector": [
           "l-"
         ],
-        "fallbackTag": "l-01-ss",
+        "fallbackTag": "l-01-vless",
         "strategy": {
           "type": "leastPing"
         }
