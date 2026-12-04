@@ -40,9 +40,9 @@
     {
       "protocol": "vless",
       "settings": {
-        "address": "155.181.43.62",
-        "port": 60702,
-        "id": "4193ba00-4edd-4d44-a36d-def1ef0b5b47",
+        "address": "148.116.111.18",
+        "port": 61406,
+        "id": "578011d5-186f-4c82-8433-b1df38fa7e56",
         "encryption": "none",
         "flow": "xtls-rprx-vision"
       },
@@ -59,21 +59,11 @@
       "tag": "l-01-vless"
     },
     {
-      "protocol": "shadowsocks",
-      "settings": {
-        "address": "129.151.82.68",
-        "port": 61312,
-        "method": "2022-blake3-chacha20-poly1305",
-        "password": "kvItugYB8skWJedaiCeG7V9E86600NnyKgDutOYoo5c="
-      },
-      "tag": "l-02-ss"
-    },
-    {
       "protocol": "vless",
       "settings": {
-        "address": "5.252.26.68",
-        "port": 61585,
-        "id": "459115af-d3e2-493d-827d-a6b48c7356da",
+        "address": "129.151.235.97",
+        "port": 63354,
+        "id": "5a275f33-470c-48d2-b21e-1087058aa999",
         "encryption": "none",
         "flow": "xtls-rprx-vision"
       },
@@ -87,12 +77,22 @@
           "shortId": "1f2519bb96e5589c"
         }
       },
-      "tag": "l-03-vless"
+      "tag": "l-02-vless"
     },
     {
       "protocol": "shadowsocks",
       "settings": {
-        "address": "47.90.157.127",
+        "address": "92.5.138.254",
+        "port": 59924,
+        "method": "2022-blake3-chacha20-poly1305",
+        "password": "t4zgUGrT9mKTAPZSuFtx+Q+ZwIImZzhKdEWsKXioUxg="
+      },
+      "tag": "l-03-ss"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "address": "47.90.211.133",
         "port": 443,
         "method": "2022-blake3-chacha20-poly1305",
         "password": "3NBsnBLanPfG6i3S2GTHineswr6EeSJPb0PCeMQoGoA="
@@ -112,10 +112,10 @@
     {
       "protocol": "shadowsocks",
       "settings": {
-        "address": "129.146.200.13",
-        "port": 50356,
+        "address": "129.151.87.28",
+        "port": 61312,
         "method": "2022-blake3-chacha20-poly1305",
-        "password": "pn97P3ODOpEYfBnP51II7zp3JSF7PzsVnx8ffaHjMVk="
+        "password": "s2rsOgYjgQzLWKRBLCpN14EoNAsrN+OsNWY67ZbWFd0="
       },
       "tag": "l-06-ss"
     },
