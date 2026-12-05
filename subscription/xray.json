@@ -40,9 +40,9 @@
     {
       "protocol": "vless",
       "settings": {
-        "address": "148.116.111.18",
-        "port": 61406,
-        "id": "578011d5-186f-4c82-8433-b1df38fa7e56",
+        "address": "84.235.160.96",
+        "port": 60738,
+        "id": "d19b2463-d743-45ea-8f51-b8394a604731",
         "encryption": "none",
         "flow": "xtls-rprx-vision"
       },
@@ -61,9 +61,9 @@
     {
       "protocol": "vless",
       "settings": {
-        "address": "129.151.235.97",
-        "port": 63354,
-        "id": "5a275f33-470c-48d2-b21e-1087058aa999",
+        "address": "157.137.191.247",
+        "port": 59256,
+        "id": "8bb89a07-5d57-4eb4-a3b4-c13dbac4a689",
         "encryption": "none",
         "flow": "xtls-rprx-vision"
       },
@@ -80,14 +80,25 @@
       "tag": "l-02-vless"
     },
     {
-      "protocol": "shadowsocks",
+      "protocol": "vless",
       "settings": {
-        "address": "92.5.138.254",
-        "port": 59924,
-        "method": "2022-blake3-chacha20-poly1305",
-        "password": "t4zgUGrT9mKTAPZSuFtx+Q+ZwIImZzhKdEWsKXioUxg="
+        "address": "109.61.39.110",
+        "port": 64599,
+        "id": "cc33d4a3-5be7-4ae1-813d-ea5ffb6433b0",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
       },
-      "tag": "l-03-ss"
+      "streamSettings": {
+        "network": "raw",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "www.cloudflare.com",
+          "fingerprint": "chrome",
+          "password": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
+          "shortId": "1f2519bb96e5589c"
+        }
+      },
+      "tag": "l-03-vless"
     },
     {
       "protocol": "shadowsocks",
@@ -102,10 +113,10 @@
     {
       "protocol": "shadowsocks",
       "settings": {
-        "address": "51.170.191.189",
-        "port": 45819,
+        "address": "92.5.138.254",
+        "port": 59924,
         "method": "2022-blake3-chacha20-poly1305",
-        "password": "F9RF6x6BIroZyj9h5z5KkRhaKcnaL9tQCxOvA/v0AJY="
+        "password": "t4zgUGrT9mKTAPZSuFtx+Q+ZwIImZzhKdEWsKXioUxg="
       },
       "tag": "l-05-ss"
     },
