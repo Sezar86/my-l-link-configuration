@@ -46,11 +46,11 @@
       "outbounds": [
         "👽 Anonymous L 🌐",
         "🇩🇪 Germany · Frankfurt · SS",
+        "🇫🇷 France · Marseille · VLESS",
         "🇧🇷 Brazil · São Paulo · SS",
-        "🇺🇸 U.S.A. · Ashburn · VLESS",
         "🇺🇸 U.S.A. · Phoenix · SS",
-        "🇬🇧 United Kingdom · Cardiff · SS",
-        "🇸🇪 Sweden · Stockholm · VLESS"
+        "🇩🇪 Germany · Frankfurt · VLESS",
+        "🇬🇧 United Kingdom · Cardiff · SS"
       ],
       "default": "👽 Anonymous L 🌐"
     },
@@ -59,11 +59,11 @@
       "tag": "👽 Anonymous L 🌐",
       "outbounds": [
         "🇩🇪 Germany · Frankfurt · SS",
+        "🇫🇷 France · Marseille · VLESS",
         "🇧🇷 Brazil · São Paulo · SS",
-        "🇺🇸 U.S.A. · Ashburn · VLESS",
         "🇺🇸 U.S.A. · Phoenix · SS",
-        "🇬🇧 United Kingdom · Cardiff · SS",
-        "🇸🇪 Sweden · Stockholm · VLESS"
+        "🇩🇪 Germany · Frankfurt · VLESS",
+        "🇬🇧 United Kingdom · Cardiff · SS"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -72,10 +72,31 @@
     {
       "type": "shadowsocks",
       "tag": "🇩🇪 Germany · Frankfurt · SS",
-      "server": "130.61.35.156",
-      "server_port": 59924,
+      "server": "47.90.211.133",
+      "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
-      "password": "g38L6zxglunlXu0CmjFayap/gpXmSKtU8i3MhcQ9uH4="
+      "password": "3NBsnBLanPfG6i3S2GTHineswr6EeSJPb0PCeMQoGoA="
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇷 France · Marseille · VLESS",
+      "server": "129.151.229.37",
+      "server_port": 65008,
+      "uuid": "d0d04741-a2c1-44b3-a927-fef1b3e7cd45",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
+          "short_id": "1f2519bb96e5589c"
+        }
+      }
     },
     {
       "type": "shadowsocks",
@@ -86,11 +107,19 @@
       "password": "UCbulgJyAm6PKom9IvSbIVAqcZ6qZcfTftja2rle3C4="
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇺🇸 U.S.A. · Phoenix · SS",
+      "server": "129.146.112.20",
+      "server_port": 50356,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "2kI2waCxUsol2MT8aluikaq2lCSxu7TwIeMRCqaL2DU="
+    },
+    {
       "type": "vless",
-      "tag": "🇺🇸 U.S.A. · Ashburn · VLESS",
-      "server": "172.234.156.119",
-      "server_port": 58737,
-      "uuid": "6bb9621d-3888-43df-b56f-63aa286e148f",
+      "tag": "🇩🇪 Germany · Frankfurt · VLESS",
+      "server": "5.252.26.116",
+      "server_port": 64106,
+      "uuid": "92e83ba9-9fda-4445-a732-4aee9fed8a80",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
@@ -105,14 +134,6 @@
           "short_id": "1f2519bb96e5589c"
         }
       }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇺🇸 U.S.A. · Phoenix · SS",
-      "server": "129.146.63.107",
-      "server_port": 50356,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "O65gnZClbLsfyzJa8g0Mlxy7QYzxWpo+I07TwHY7Wx0="
     },
     {
       "type": "shadowsocks",
@@ -121,27 +142,6 @@
       "server_port": 61312,
       "method": "2022-blake3-chacha20-poly1305",
       "password": "jiCiLJRa/G5e6MTa2qi+UdIhvq2KaEtDlum908uksxA="
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇪 Sweden · Stockholm · VLESS",
-      "server": "158.179.204.207",
-      "server_port": 64123,
-      "uuid": "02326716-9276-4c38-83aa-75ee22077a5c",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
-          "short_id": "1f2519bb96e5589c"
-        }
-      }
     },
     {
       "type": "direct",
