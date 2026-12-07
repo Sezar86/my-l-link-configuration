@@ -45,11 +45,11 @@
       "tag": "👽 Anonymous L 🚀",
       "outbounds": [
         "👽 Anonymous L 🌐",
-        "🇫🇷 France · Marseille · VLESS",
-        "🇳🇱 Netherlands · Amsterdam · VLESS",
-        "🇬🇧 United Kingdom · Cardiff · SS",
+        "🇨🇱 Chile · Valparaiso · VLESS",
+        "🇳🇱 Netherlands · Amsterdam · SS",
+        "🇲🇽 Mexico · Monterrey · VLESS",
         "🇺🇸 U.S.A. · Phoenix · SS",
-        "🇮🇹 Italy · Milan · VLESS",
+        "🇬🇧 United Kingdom · Cardiff · SS",
         "🇧🇷 Brazil · São Paulo · SS"
       ],
       "default": "👽 Anonymous L 🌐"
@@ -58,11 +58,11 @@
       "type": "urltest",
       "tag": "👽 Anonymous L 🌐",
       "outbounds": [
-        "🇫🇷 France · Marseille · VLESS",
-        "🇳🇱 Netherlands · Amsterdam · VLESS",
-        "🇬🇧 United Kingdom · Cardiff · SS",
+        "🇨🇱 Chile · Valparaiso · VLESS",
+        "🇳🇱 Netherlands · Amsterdam · SS",
+        "🇲🇽 Mexico · Monterrey · VLESS",
         "🇺🇸 U.S.A. · Phoenix · SS",
-        "🇮🇹 Italy · Milan · VLESS",
+        "🇬🇧 United Kingdom · Cardiff · SS",
         "🇧🇷 Brazil · São Paulo · SS"
       ],
       "url": "https://www.gstatic.com/generate_204",
@@ -71,31 +71,10 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇷 France · Marseille · VLESS",
-      "server": "129.151.229.37",
-      "server_port": 65008,
-      "uuid": "d0d04741-a2c1-44b3-a927-fef1b3e7cd45",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
-          "short_id": "1f2519bb96e5589c"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇳🇱 Netherlands · Amsterdam · VLESS",
-      "server": "51.170.183.70",
-      "server_port": 60772,
-      "uuid": "e41813d7-e535-4af0-aacb-4cb3ab457b8a",
+      "tag": "🇨🇱 Chile · Valparaiso · VLESS",
+      "server": "155.181.43.62",
+      "server_port": 60702,
+      "uuid": "4193ba00-4edd-4d44-a36d-def1ef0b5b47",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
@@ -113,11 +92,32 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇬🇧 United Kingdom · Cardiff · SS",
-      "server": "129.151.84.173",
-      "server_port": 61312,
+      "tag": "🇳🇱 Netherlands · Amsterdam · SS",
+      "server": "134.98.140.149",
+      "server_port": 45819,
       "method": "2022-blake3-chacha20-poly1305",
-      "password": "jiCiLJRa/G5e6MTa2qi+UdIhvq2KaEtDlum908uksxA="
+      "password": "Ep+PUloBIoP3F63bLsduDd1alj86AYIdA3NpRg5oW8k="
+    },
+    {
+      "type": "vless",
+      "tag": "🇲🇽 Mexico · Monterrey · VLESS",
+      "server": "157.137.191.247",
+      "server_port": 59256,
+      "uuid": "8bb89a07-5d57-4eb4-a3b4-c13dbac4a689",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
+          "short_id": "1f2519bb96e5589c"
+        }
+      }
     },
     {
       "type": "shadowsocks",
@@ -128,25 +128,12 @@
       "password": "FdakiR5H54XrsrIIsbv3hbBrjW2H19OBOU5Ge+3NBWE="
     },
     {
-      "type": "vless",
-      "tag": "🇮🇹 Italy · Milan · VLESS",
-      "server": "104.105.78.25",
-      "server_port": 59457,
-      "uuid": "340657b5-6af9-4cd3-bfd7-715899ae7d37",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
-          "short_id": "1f2519bb96e5589c"
-        }
-      }
+      "type": "shadowsocks",
+      "tag": "🇬🇧 United Kingdom · Cardiff · SS",
+      "server": "129.151.84.173",
+      "server_port": 61312,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "jiCiLJRa/G5e6MTa2qi+UdIhvq2KaEtDlum908uksxA="
     },
     {
       "type": "shadowsocks",

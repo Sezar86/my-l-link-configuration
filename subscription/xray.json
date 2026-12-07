@@ -40,9 +40,9 @@
     {
       "protocol": "vless",
       "settings": {
-        "address": "129.151.229.37",
-        "port": 65008,
-        "id": "d0d04741-a2c1-44b3-a927-fef1b3e7cd45",
+        "address": "155.181.43.62",
+        "port": 60702,
+        "id": "4193ba00-4edd-4d44-a36d-def1ef0b5b47",
         "encryption": "none",
         "flow": "xtls-rprx-vision"
       },
@@ -59,11 +59,21 @@
       "tag": "l-01-vless"
     },
     {
+      "protocol": "shadowsocks",
+      "settings": {
+        "address": "134.98.140.149",
+        "port": 45819,
+        "method": "2022-blake3-chacha20-poly1305",
+        "password": "Ep+PUloBIoP3F63bLsduDd1alj86AYIdA3NpRg5oW8k="
+      },
+      "tag": "l-02-ss"
+    },
+    {
       "protocol": "vless",
       "settings": {
-        "address": "51.170.183.70",
-        "port": 60772,
-        "id": "e41813d7-e535-4af0-aacb-4cb3ab457b8a",
+        "address": "157.137.191.247",
+        "port": 59256,
+        "id": "8bb89a07-5d57-4eb4-a3b4-c13dbac4a689",
         "encryption": "none",
         "flow": "xtls-rprx-vision"
       },
@@ -77,17 +87,7 @@
           "shortId": "1f2519bb96e5589c"
         }
       },
-      "tag": "l-02-vless"
-    },
-    {
-      "protocol": "shadowsocks",
-      "settings": {
-        "address": "129.151.84.173",
-        "port": 61312,
-        "method": "2022-blake3-chacha20-poly1305",
-        "password": "jiCiLJRa/G5e6MTa2qi+UdIhvq2KaEtDlum908uksxA="
-      },
-      "tag": "l-03-ss"
+      "tag": "l-03-vless"
     },
     {
       "protocol": "shadowsocks",
@@ -100,25 +100,14 @@
       "tag": "l-04-ss"
     },
     {
-      "protocol": "vless",
+      "protocol": "shadowsocks",
       "settings": {
-        "address": "104.105.78.25",
-        "port": 59457,
-        "id": "340657b5-6af9-4cd3-bfd7-715899ae7d37",
-        "encryption": "none",
-        "flow": "xtls-rprx-vision"
+        "address": "129.151.84.173",
+        "port": 61312,
+        "method": "2022-blake3-chacha20-poly1305",
+        "password": "jiCiLJRa/G5e6MTa2qi+UdIhvq2KaEtDlum908uksxA="
       },
-      "streamSettings": {
-        "network": "raw",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "www.cloudflare.com",
-          "fingerprint": "chrome",
-          "password": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
-          "shortId": "1f2519bb96e5589c"
-        }
-      },
-      "tag": "l-05-vless"
+      "tag": "l-05-ss"
     },
     {
       "protocol": "shadowsocks",
