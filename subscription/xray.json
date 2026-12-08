@@ -40,9 +40,9 @@
     {
       "protocol": "vless",
       "settings": {
-        "address": "155.181.43.62",
-        "port": 60702,
-        "id": "4193ba00-4edd-4d44-a36d-def1ef0b5b47",
+        "address": "172.233.21.78",
+        "port": 65008,
+        "id": "bb7021de-934a-4d67-a339-9ca00c4ff2f3",
         "encryption": "none",
         "flow": "xtls-rprx-vision"
       },
@@ -71,9 +71,9 @@
     {
       "protocol": "vless",
       "settings": {
-        "address": "157.137.191.247",
-        "port": 59256,
-        "id": "8bb89a07-5d57-4eb4-a3b4-c13dbac4a689",
+        "address": "82.70.57.68",
+        "port": 59954,
+        "id": "df925a70-8247-418d-a57e-f3e472774a4f",
         "encryption": "none",
         "flow": "xtls-rprx-vision"
       },
@@ -102,22 +102,33 @@
     {
       "protocol": "shadowsocks",
       "settings": {
-        "address": "129.151.84.173",
+        "address": "129.151.91.85",
         "port": 61312,
         "method": "2022-blake3-chacha20-poly1305",
-        "password": "jiCiLJRa/G5e6MTa2qi+UdIhvq2KaEtDlum908uksxA="
+        "password": "Wshs0fQJoEiFn/1On5j0QzClX1DCiaDQzV27XZYq/EA="
       },
       "tag": "l-05-ss"
     },
     {
-      "protocol": "shadowsocks",
+      "protocol": "vless",
       "settings": {
-        "address": "136.248.72.135",
-        "port": 59319,
-        "method": "2022-blake3-chacha20-poly1305",
-        "password": "UCbulgJyAm6PKom9IvSbIVAqcZ6qZcfTftja2rle3C4="
+        "address": "82.158.120.49",
+        "port": 65159,
+        "id": "df34aa9a-c7e9-4b74-b73e-41bc57f281f5",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
       },
-      "tag": "l-06-ss"
+      "streamSettings": {
+        "network": "raw",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "www.cloudflare.com",
+          "fingerprint": "chrome",
+          "password": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
+          "shortId": "1f2519bb96e5589c"
+        }
+      },
+      "tag": "l-06-vless"
     },
     {
       "tag": "direct",
