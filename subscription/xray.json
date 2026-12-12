@@ -40,9 +40,9 @@
     {
       "protocol": "vless",
       "settings": {
-        "address": "158.179.205.99",
-        "port": 60893,
-        "id": "89c1d6d7-0f71-4ab1-96e8-a774017f97fb",
+        "address": "104.105.95.105",
+        "port": 65522,
+        "id": "77b21a0b-7686-437f-b8d0-3812de9efbe5",
         "encryption": "none",
         "flow": "xtls-rprx-vision"
       },
@@ -61,19 +61,19 @@
     {
       "protocol": "shadowsocks",
       "settings": {
-        "address": "158.101.215.237",
+        "address": "84.235.174.249",
         "port": 45819,
         "method": "2022-blake3-chacha20-poly1305",
-        "password": "UgIa56tgCoZnA9WtJoZwnZJ83uLZ0pKpVk4n/L3yNis="
+        "password": "kLcKb6nxJu2/UuwGqv1HnATiUsKKJ9LUeB/p5G9IFGw="
       },
       "tag": "l-02-ss"
     },
     {
       "protocol": "vless",
       "settings": {
-        "address": "172.233.16.234",
-        "port": 61211,
-        "id": "8510c0f6-f823-4372-8a65-fd9ba008a4ee",
+        "address": "79.72.17.222",
+        "port": 65362,
+        "id": "5bffd97e-e042-409a-b78d-994596ade318",
         "encryption": "none",
         "flow": "xtls-rprx-vision"
       },
@@ -92,30 +92,30 @@
     {
       "protocol": "shadowsocks",
       "settings": {
-        "address": "141.148.147.63",
-        "port": 50356,
+        "address": "47.90.132.189",
+        "port": 443,
         "method": "2022-blake3-chacha20-poly1305",
-        "password": "thXdGFujl9qipg1bpbuyGIAKOCwoEjxBx40jnR7CpsY="
+        "password": "3NBsnBLanPfG6i3S2GTHineswr6EeSJPb0PCeMQoGoA="
       },
       "tag": "l-04-ss"
     },
     {
       "protocol": "shadowsocks",
       "settings": {
-        "address": "130.61.130.91",
+        "address": "130.61.231.211",
         "port": 59924,
         "method": "2022-blake3-chacha20-poly1305",
-        "password": "BCHvv3/cTrXitb59t8f+rLC4KrveDtx9bNH3Mi4rgp8="
+        "password": "nZ2TnbYX5fbxt9tdLnvpVl1pOGsVbHt2BBOIYAGFLPU="
       },
       "tag": "l-05-ss"
     },
     {
       "protocol": "shadowsocks",
       "settings": {
-        "address": "129.151.67.205",
-        "port": 61312,
+        "address": "141.148.147.63",
+        "port": 50356,
         "method": "2022-blake3-chacha20-poly1305",
-        "password": "6GgybF6IZVrk5thfWGbNvJDEjtlZZ0z+JBkfPmvVTeA="
+        "password": "thXdGFujl9qipg1bpbuyGIAKOCwoEjxBx40jnR7CpsY="
       },
       "tag": "l-06-ss"
     },
