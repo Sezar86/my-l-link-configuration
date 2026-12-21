@@ -38,11 +38,21 @@
   ],
   "outbounds": [
     {
+      "protocol": "shadowsocks",
+      "settings": {
+        "address": "163.176.253.186",
+        "port": 59319,
+        "method": "2022-blake3-chacha20-poly1305",
+        "password": "DWUXs6RBDQNgdCrhGDvTy7nEcigNcpl1TmSza9AjqDM="
+      },
+      "tag": "l-01-ss"
+    },
+    {
       "protocol": "vless",
       "settings": {
-        "address": "139.144.194.146",
-        "port": 60475,
-        "id": "8c872a24-fd8a-4f66-af3c-fe624a1e612d",
+        "address": "103.215.217.70",
+        "port": 60139,
+        "id": "0c3a7014-b4cd-46ba-84a2-b78297b290cb",
         "encryption": "none",
         "flow": "xtls-rprx-vision"
       },
@@ -56,7 +66,48 @@
           "shortId": "1f2519bb96e5589c"
         }
       },
-      "tag": "l-01-vless"
+      "tag": "l-02-vless"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "address": "84.235.181.159",
+        "port": 45819,
+        "method": "2022-blake3-chacha20-poly1305",
+        "password": "h5tdCEummVMD51aKgE4VwHo45fRONQiBfgE90WFhfNg="
+      },
+      "tag": "l-03-ss"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "address": "129.151.71.103",
+        "port": 61312,
+        "method": "2022-blake3-chacha20-poly1305",
+        "password": "3wMifdOJPAXlIkl0/vdEINN4qhpNOvONMStZ/vfUk1s="
+      },
+      "tag": "l-04-ss"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "address": "82.70.238.180",
+        "port": 61117,
+        "id": "7f71c3b3-73a7-4f2e-8298-a09186c70739",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
+      },
+      "streamSettings": {
+        "network": "raw",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "www.cloudflare.com",
+          "fingerprint": "chrome",
+          "password": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
+          "shortId": "1f2519bb96e5589c"
+        }
+      },
+      "tag": "l-05-vless"
     },
     {
       "protocol": "shadowsocks",
@@ -65,68 +116,6 @@
         "port": 50356,
         "method": "2022-blake3-chacha20-poly1305",
         "password": "3yJfb41FRnnkYYFTZXXj6Nw1KQG6wCBy+47iuFykQc0="
-      },
-      "tag": "l-02-ss"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "address": "143.47.185.42",
-        "port": 60304,
-        "id": "94044004-0d28-4272-af11-d7c523442c94",
-        "encryption": "none",
-        "flow": "xtls-rprx-vision"
-      },
-      "streamSettings": {
-        "network": "raw",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "www.cloudflare.com",
-          "fingerprint": "chrome",
-          "password": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
-          "shortId": "1f2519bb96e5589c"
-        }
-      },
-      "tag": "l-03-vless"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "address": "82.70.53.98",
-        "port": 65508,
-        "id": "9a5dd381-b85e-4669-93b7-4162f4414044",
-        "encryption": "none",
-        "flow": "xtls-rprx-vision"
-      },
-      "streamSettings": {
-        "network": "raw",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "www.cloudflare.com",
-          "fingerprint": "chrome",
-          "password": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
-          "shortId": "1f2519bb96e5589c"
-        }
-      },
-      "tag": "l-04-vless"
-    },
-    {
-      "protocol": "shadowsocks",
-      "settings": {
-        "address": "144.22.185.209",
-        "port": 59319,
-        "method": "2022-blake3-chacha20-poly1305",
-        "password": "NYcpvDkQvBHHdbGJCN6hfMUrp2fnflgp2qHegUQJQYo="
-      },
-      "tag": "l-05-ss"
-    },
-    {
-      "protocol": "shadowsocks",
-      "settings": {
-        "address": "130.61.181.235",
-        "port": 59924,
-        "method": "2022-blake3-chacha20-poly1305",
-        "password": "1JrtxL5YSoi3wtbaO0KhUIOZAUrpol90BTRiS09xlP0="
       },
       "tag": "l-06-ss"
     },
@@ -147,7 +136,7 @@
         "selector": [
           "l-"
         ],
-        "fallbackTag": "l-01-vless",
+        "fallbackTag": "l-01-ss",
         "strategy": {
           "type": "leastPing"
         }
