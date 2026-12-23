@@ -40,9 +40,9 @@
     {
       "protocol": "vless",
       "settings": {
-        "address": "5.252.26.133",
-        "port": 58473,
-        "id": "d37015f5-6693-4246-abd1-832801bc409d",
+        "address": "168.129.179.30",
+        "port": 64745,
+        "id": "3acc04f9-c04f-4bee-8481-91c23f58ee9e",
         "encryption": "none",
         "flow": "xtls-rprx-vision"
       },
@@ -59,21 +59,32 @@
       "tag": "l-01-vless"
     },
     {
-      "protocol": "shadowsocks",
+      "protocol": "vless",
       "settings": {
-        "address": "51.170.180.118",
-        "port": 45819,
-        "method": "2022-blake3-chacha20-poly1305",
-        "password": "zhhtUg8exw2TxsQbk5au7KC2UDR+H7NwHwBojOPYwm0="
+        "address": "172.233.199.214",
+        "port": 65135,
+        "id": "935cbfd8-3bd0-4858-90e7-cf0af7bf674e",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
       },
-      "tag": "l-02-ss"
+      "streamSettings": {
+        "network": "raw",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "www.cloudflare.com",
+          "fingerprint": "chrome",
+          "password": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
+          "shortId": "1f2519bb96e5589c"
+        }
+      },
+      "tag": "l-02-vless"
     },
     {
       "protocol": "vless",
       "settings": {
-        "address": "104.105.75.102",
-        "port": 65384,
-        "id": "46f39f51-b2f2-480f-81b7-8281258b62ce",
+        "address": "51.170.177.100",
+        "port": 58009,
+        "id": "01a21aea-996e-4405-92b7-e0283506a8dc",
         "encryption": "none",
         "flow": "xtls-rprx-vision"
       },
@@ -92,20 +103,20 @@
     {
       "protocol": "shadowsocks",
       "settings": {
-        "address": "129.151.70.86",
-        "port": 61312,
+        "address": "163.176.253.186",
+        "port": 59319,
         "method": "2022-blake3-chacha20-poly1305",
-        "password": "QjTp2feoTwp/mvuhVHtTl8TjytNDX1pMhhTLPp/EjmI="
+        "password": "DWUXs6RBDQNgdCrhGDvTy7nEcigNcpl1TmSza9AjqDM="
       },
       "tag": "l-04-ss"
     },
     {
       "protocol": "shadowsocks",
       "settings": {
-        "address": "163.176.253.186",
-        "port": 59319,
+        "address": "144.24.226.222",
+        "port": 61312,
         "method": "2022-blake3-chacha20-poly1305",
-        "password": "DWUXs6RBDQNgdCrhGDvTy7nEcigNcpl1TmSza9AjqDM="
+        "password": "/uGhQ6uyAt7fAY1g9UsDKKLxyodd0KnXjfuxReAMtDA="
       },
       "tag": "l-05-ss"
     },
