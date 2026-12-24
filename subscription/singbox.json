@@ -45,11 +45,11 @@
       "tag": "👽 Anonymous L 🚀",
       "outbounds": [
         "👽 Anonymous L 🌐",
-        "🇲🇽 Mexico · Monterrey · VLESS",
-        "🇩🇪 Germany · Frankfurt · SS",
-        "🇰🇿 Kazakhstan · Almaty · VLESS",
-        "🇩🇪 Germany · Frankfurt · SS #2",
         "🇬🇧 United Kingdom · Cardiff · SS",
+        "🇩🇪 Germany · Frankfurt · SS",
+        "🇺🇸 U.S.A. · Phoenix · SS",
+        "🇲🇽 Mexico · Monterrey · VLESS",
+        "🇨🇱 Chile · Valparaiso · VLESS",
         "🇧🇷 Brazil · São Paulo · SS"
       ],
       "default": "👽 Anonymous L 🌐"
@@ -58,16 +58,40 @@
       "type": "urltest",
       "tag": "👽 Anonymous L 🌐",
       "outbounds": [
-        "🇲🇽 Mexico · Monterrey · VLESS",
-        "🇩🇪 Germany · Frankfurt · SS",
-        "🇰🇿 Kazakhstan · Almaty · VLESS",
-        "🇩🇪 Germany · Frankfurt · SS #2",
         "🇬🇧 United Kingdom · Cardiff · SS",
+        "🇩🇪 Germany · Frankfurt · SS",
+        "🇺🇸 U.S.A. · Phoenix · SS",
+        "🇲🇽 Mexico · Monterrey · VLESS",
+        "🇨🇱 Chile · Valparaiso · VLESS",
         "🇧🇷 Brazil · São Paulo · SS"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
       "tolerance": 50
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇬🇧 United Kingdom · Cardiff · SS",
+      "server": "129.151.80.226",
+      "server_port": 61312,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "2nsj4WalhOH0A/HHFnMUt21qMs0X3k6pLm476PMbBWg="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 Germany · Frankfurt · SS",
+      "server": "130.61.145.70",
+      "server_port": 59924,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "q+6UPBODXr4DyMF7on3FxqKwTs7rM5WNf1sg6i4bhV8="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇺🇸 U.S.A. · Phoenix · SS",
+      "server": "129.146.121.120",
+      "server_port": 50356,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "/t5fn/cktRLFHEdjJUQ7XLXU/1AA5xsnTjjf80cFMpM="
     },
     {
       "type": "vless",
@@ -91,19 +115,11 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 Germany · Frankfurt · SS",
-      "server": "47.90.133.180",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "3NBsnBLanPfG6i3S2GTHineswr6EeSJPb0PCeMQoGoA="
-    },
-    {
       "type": "vless",
-      "tag": "🇰🇿 Kazakhstan · Almaty · VLESS",
-      "server": "103.215.217.74",
-      "server_port": 61472,
-      "uuid": "b5aa3059-6a94-4785-93e7-6bd487712f6d",
+      "tag": "🇨🇱 Chile · Valparaiso · VLESS",
+      "server": "168.129.179.30",
+      "server_port": 64745,
+      "uuid": "3acc04f9-c04f-4bee-8481-91c23f58ee9e",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
@@ -118,22 +134,6 @@
           "short_id": "1f2519bb96e5589c"
         }
       }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 Germany · Frankfurt · SS #2",
-      "server": "130.61.145.70",
-      "server_port": 59924,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "q+6UPBODXr4DyMF7on3FxqKwTs7rM5WNf1sg6i4bhV8="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇬🇧 United Kingdom · Cardiff · SS",
-      "server": "129.151.80.226",
-      "server_port": 61312,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "2nsj4WalhOH0A/HHFnMUt21qMs0X3k6pLm476PMbBWg="
     },
     {
       "type": "shadowsocks",
