@@ -40,9 +40,9 @@
     {
       "protocol": "vless",
       "settings": {
-        "address": "103.215.217.124",
-        "port": 58823,
-        "id": "8825377f-e4ce-4634-be1f-adc2bb73c756",
+        "address": "139.177.101.193",
+        "port": 61794,
+        "id": "83e3ee4a-40e1-498e-81e0-ec6b94ce1258",
         "encryption": "none",
         "flow": "xtls-rprx-vision"
       },
@@ -61,9 +61,9 @@
     {
       "protocol": "vless",
       "settings": {
-        "address": "79.76.35.76",
-        "port": 63819,
-        "id": "e05066aa-7a85-49f9-8234-6f8603d391ef",
+        "address": "5.252.26.37",
+        "port": 60138,
+        "id": "bea75992-4ff0-43c8-a0a5-c53f477e2b20",
         "encryption": "none",
         "flow": "xtls-rprx-vision"
       },
@@ -92,12 +92,22 @@
     {
       "protocol": "shadowsocks",
       "settings": {
+        "address": "129.151.93.243",
+        "port": 61312,
+        "method": "2022-blake3-chacha20-poly1305",
+        "password": "prBO1Mj+7OYvyXKrTKHxfYFe44J8TCyHBKnBdVFDGVo="
+      },
+      "tag": "l-04-ss"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
         "address": "152.70.213.221",
         "port": 59319,
         "method": "2022-blake3-chacha20-poly1305",
         "password": "j5spXVyebuFKlRFKH2qyUq+uo5Rk7Yyvl9ZO5kAY2QU="
       },
-      "tag": "l-04-ss"
+      "tag": "l-05-ss"
     },
     {
       "protocol": "shadowsocks",
@@ -107,28 +117,7 @@
         "method": "2022-blake3-chacha20-poly1305",
         "password": "O1XdiB9qm09I59CQGDHZA1Mf3/iOvdybGE9quWILX9o="
       },
-      "tag": "l-05-ss"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "address": "134.98.140.104",
-        "port": 58604,
-        "id": "b10acc09-9b72-48ab-b23e-51d405126831",
-        "encryption": "none",
-        "flow": "xtls-rprx-vision"
-      },
-      "streamSettings": {
-        "network": "raw",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "www.cloudflare.com",
-          "fingerprint": "chrome",
-          "password": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
-          "shortId": "1f2519bb96e5589c"
-        }
-      },
-      "tag": "l-06-vless"
+      "tag": "l-06-ss"
     },
     {
       "tag": "direct",
